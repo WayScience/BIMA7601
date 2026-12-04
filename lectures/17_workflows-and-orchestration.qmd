@@ -1,0 +1,35 @@
+---
+title: "Workflows and orchestration"
+subtitle: "BIMA7601 | Module 4: Reproducible workflows & deployment"
+author: "Gregory Way"
+date: "2027-03-30"
+---
+
+## Session Overview
+
+- **Module:** Module 4: Reproducible workflows & deployment
+- **Format:** Lecture/Hands-on
+- **Focus:** Workflow orchestration tools, and when a project needs one
+
+::: {.notes}
+Session 17 (2027-03-30) — Workflows and orchestration. Format: Lecture/Hands-on.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

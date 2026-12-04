@@ -1,0 +1,35 @@
+---
+title: "CI/CD for research pipelines"
+subtitle: "BIMA7601 | Module 4: Reproducible workflows & deployment"
+author: "Gregory Way"
+date: "2027-04-13"
+---
+
+## Session Overview
+
+- **Module:** Module 4: Reproducible workflows & deployment
+- **Format:** Lecture/Hands-on
+- **Focus:** What CI/CD is and why it matters for a research pipeline (not just production software)
+
+::: {.notes}
+Session 21 (2027-04-13) — CI/CD for research pipelines. Format: Lecture/Hands-on.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

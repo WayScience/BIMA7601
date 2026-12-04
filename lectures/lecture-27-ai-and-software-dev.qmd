@@ -1,0 +1,29 @@
+---
+title: "Artificial Intelligence and Software Development"
+subtitle: "BIMA7601 | Module 6: Summary"
+author: "Gregory Way, PhD"
+date: "2027-05-06"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Session Overview
+
+- **Module:** Module 6: Summary
+- **Format:** Lecture/Hands-on
+- **Focus:** Paired programming with AI under the course's AI/ML use principles
+
+## Learning Objectives
+
+- Apply AI coding assistants effectively while maintaining reproducibility, code quality, and ownership.
+- Follow AMC AI/ML principles: protect identifiable patient data, critically verify outputs for bias/hallucinations, and disclose AI tool usage transparently.
+- Compare AI-generated implementations against foundational by-hand reasoning and automated tests.
+
+## Core Concepts
+
+- *Placeholder — content to be developed for BIMA7601 Spring 2027.*

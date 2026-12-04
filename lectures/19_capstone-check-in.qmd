@@ -1,0 +1,35 @@
+---
+title: "Capstone check-in and in-class work time"
+subtitle: "BIMA7601 | Module 4: Reproducible workflows & deployment"
+author: "Gregory Way / Jim Costello"
+date: "2027-04-06"
+---
+
+## Session Overview
+
+- **Module:** Module 4: Reproducible workflows & deployment
+- **Format:** Hands-on
+- **Focus:** How is the capstone going? Time in class to work and discuss with TAs/Instructors
+
+::: {.notes}
+Session 19 (2027-04-06) — Capstone check-in and in-class work time. Format: Hands-on.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

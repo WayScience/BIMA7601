@@ -1,0 +1,35 @@
+---
+title: "Responsible data management II"
+subtitle: "BIMA7601 | Module 3: Biomedical data standards & regulatory context"
+author: "Michelle Edelmann (CCPM)"
+date: "2027-03-11"
+---
+
+## Session Overview
+
+- **Module:** Module 3: Biomedical data standards & regulatory context
+- **Format:** Lecture
+- **Focus:** More technical lecture: data use agreements, de-identification, access control
+
+::: {.notes}
+Session 14 (2027-03-11) — Responsible data management II. Format: Lecture.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

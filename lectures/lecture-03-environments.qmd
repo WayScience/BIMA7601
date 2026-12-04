@@ -1,0 +1,134 @@
+---
+title: "Environments"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way, PhD"
+date: "2027-02-04"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- What are computational environments and why do they matter?
+- Integrated Development Environments (IDEs) and Jupyter kernels
+- Package & environment managers: Conda, Mamba, UV, Poetry
+- Containerization with Docker and CI/CD automation
+- Hands-on: Setting up and managing a Conda environment
+
+## What Is a Computational Environment?
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Definition:** The system where your software runs—including OS, hardware (CPU/GPU), system drivers, and installed package versions.
+- **Key reality:** Environments vary widely from computer to computer, and small version mismatches can break code or subtly alter results.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s03-environments/computational-environment-diagram.png){fig-alt="Diagram of layers in a computational environment" fig-align="center" width="100%"}
+:::
+::::
+
+## Why Environments Matter: Two Case Studies
+
+- **Case Study #1 (Hardware & Drivers):** Two collaborators installed identical Python package versions, but mismatched CUDA drivers caused GPU-accelerated scripts to fail on one machine.
+- **Case Study #2 (Local → Cloud Scaling):** A script prototyped locally failed when migrated to AWS because implicit system dependencies weren't captured in a reproducible environment spec.
+
+## Integrated Development Environments (IDEs)
+
+:::: {.columns}
+::: {.column width="58%"}
+- Applications combining a code editor, terminal, debugger, and environment/kernel integration.
+- **Common options:** VS Code, RStudio, JupyterLab, PyCharm, Vim, Emacs.
+- **IDE mindset:** Pick one or two, customize them for your workflow, and periodically re-evaluate—tools can become stale or deprecated (e.g., Atom).
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s03-environments/ide-vscode.png){fig-alt="VS Code logo" fig-align="center" width="35%"}
+![](../assets/lectures/s03-environments/ide-rstudio.png){fig-alt="RStudio logo" fig-align="center" width="35%"}
+![](../assets/lectures/s03-environments/ide-jupyter.png){fig-alt="Jupyter logo" fig-align="center" width="35%"}
+![](../assets/lectures/s03-environments/ide-pycharm.png){fig-alt="PyCharm logo" fig-align="center" width="35%"}
+:::
+::::
+
+## Jupyter Notebooks & Kernels
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Jupyter notebooks** combine executable code, narrative markdown, and inline outputs for interactive exploration.
+- **Kernels** are isolated execution environments (Python, R, Julia) bound to specific virtual/conda environments so notebooks run with exact project dependencies.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s03-environments/jupyter-kernels.png){fig-alt="Jupyter kernel architecture diagram" fig-align="center" width="100%"}
+:::
+::::
+
+## Conda, Miniconda, Conda-Forge & Bioconda
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Conda / Miniconda:** Cross-platform package and environment manager for Python, R, and compiled system libraries.
+- **Conda-Forge & Bioconda:** Community-maintained channels providing up-to-date scientific and bioinformatics packages.
+- **Mamba / UV:** Fast modern alternatives for resolving environments and Python dependencies cleanly.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s03-environments/anaconda-ecosystem.png){fig-alt="Anaconda, Conda, and Miniconda ecosystem" fig-align="center" width="90%"}
+![](../assets/lectures/s03-environments/conda-forge-logo.png){fig-alt="Conda-Forge logo" fig-align="center" width="42%"}
+![](../assets/lectures/s03-environments/bioconda-logo.png){fig-alt="Bioconda logo" fig-align="center" width="42%"}
+:::
+::::
+
+## Dependency Specification: `pyproject.toml` & Poetry / UV
+
+:::: {.columns}
+::: {.column width="55%"}
+- Python packaging tools like **Poetry** and **UV** manage dependencies declaratively in `pyproject.toml` and generate exact lockfiles (`poetry.lock` / `uv.lock`).
+- Lockfiles pin transitive dependencies so collaborators install the exact same package graph.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s03-environments/poetry-pyproject-example.png){fig-alt="Example pyproject.toml dependency configuration" fig-align="center" width="100%"}
+:::
+::::
+
+## Containers with Docker
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Docker containers** package code, runtime, system libraries, and OS-level dependencies into a portable, isolated unit.
+- Ensures your pipeline runs identically on a laptop, an HPC cluster, or the cloud.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s03-environments/docker-logo.png){fig-alt="Docker logo" fig-align="center" width="60%"}
+![](../assets/lectures/s03-environments/docker-containers-diagram.png){fig-alt="Docker container isolation diagram" fig-align="center" width="95%"}
+:::
+::::
+
+## Continuous Integration (CI/CD)
+
+:::: {.columns}
+::: {.column width="55%"}
+- **CI/CD** (e.g., GitHub Actions) automatically builds your environment, runs tests, and validates changes on every commit or pull request.
+- Catches broken dependencies and environment drift early before results are published.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s03-environments/cicd-github-actions.png){fig-alt="GitHub Actions CI/CD icon" fig-align="center" width="55%"}
+![](../assets/lectures/s03-environments/cicd-workflow-animation.gif){fig-alt="Animated CI/CD workflow" fig-align="center" width="100%"}
+:::
+::::
+
+## Hands-On: Setting Up a Conda Environment
+
+1. **Install Miniconda** ([docs](https://docs.anaconda.com/miniconda/miniconda-install/)) and verify with `conda --version`.
+2. **Write `environment.yml`** specifying `name`, `channels` (`conda-forge`, `defaults`), and pinned `dependencies` (e.g., `python=3.11`, `jupyter=1.0`, `pandas=2.0`).
+3. **Create & activate:** Run `conda env create -f environment.yml`, then `conda activate <NAME>` and `conda list`.
+4. **Modify reproducibly:** Add new packages (e.g., `matplotlib`) to `environment.yml` and run `conda env update --file environment.yml` rather than mixing `pip` and `conda` ad hoc.
+5. **Course environment:** Inspect and build the course `jupyter_environment.yml` from the repository.

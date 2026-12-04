@@ -1,0 +1,29 @@
+---
+title: "FAIR, Metadata, and File Formats"
+subtitle: "BIMA7601 | Module 3: Biomedical data standards & regulatory context"
+author: "Gregory Way, PhD"
+date: "2027-03-23"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Session Overview
+
+- **Module:** Module 3: Biomedical data standards & regulatory context
+- **Format:** Lecture/Hands-on
+- **Focus:** What does it mean to have FAIR data? What are metadata standards? Why are file formats important?
+
+## Learning Objectives
+
+- Define the **FAIR** principles (Findable, Accessible, Interoperable, Reusable) in biomedical data science.
+- Evaluate community metadata standards and ontologies for research datasets.
+- Compare common biomedical and tabular file formats (e.g., CSV/TSV, Parquet, HDF5, Zarr, OME-TIFF) for performance and interoperability.
+
+## Core Concepts
+
+- *Placeholder — content to be developed for BIMA7601 Spring 2027.*

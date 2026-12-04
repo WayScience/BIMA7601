@@ -1,0 +1,35 @@
+---
+title: "Algorithmic thinking"
+subtitle: "BIMA7601 | Module 2: Algorithms"
+author: "Fuyong Xing"
+date: "2027-02-18"
+---
+
+## Session Overview
+
+- **Module:** Module 2: Algorithms
+- **Format:** Lecture
+- **Focus:** Algorithm complexity, correctness, and tradeoffs
+
+::: {.notes}
+Session 08 (2027-02-18) — Algorithmic thinking. Format: Lecture.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

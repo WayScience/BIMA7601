@@ -1,0 +1,35 @@
+---
+title: "Version control"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way"
+date: "2027-01-28"
+---
+
+## Session Overview
+
+- **Module:** Module 1: Reproducible practice fundamentals
+- **Format:** Lecture/Hands-on
+- **Focus:** Principles and practice of version control, basics of git/GitHub, computational biologist mindset
+
+::: {.notes}
+Session 02 (2027-01-28) — Version control. Format: Lecture/Hands-on.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

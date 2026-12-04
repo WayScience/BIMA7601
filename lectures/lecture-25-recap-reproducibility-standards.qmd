@@ -1,0 +1,96 @@
+---
+title: "A Recap of Reproducibility Standards"
+subtitle: "BIMA7601 | Module 6: Summary"
+author: "Gregory Way, PhD"
+date: "2027-04-29"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- Reproducibility as our "North Star"
+- Course recap: from version control to packages and workflows
+- Reproducibility is multifactorial & operates on a sliding scale
+- Continuous improvement & tips for achieving Gold-tier reproducibility
+- Hands-on: Improving course materials via Pull Request
+
+## Reproducibility as an Iterative Process
+
+:::: {.columns}
+::: {.column width="58%"}
+- *What is science, if it's not reproducible?*
+- Reproducibility isn't an all-or-nothing checkbox—it is built **commit by commit**, **PR by PR**, and **project by project**.
+- Every small improvement (better READMEs, pinned environments, unit tests, modular scripts) compounds over your PhD.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s25-recap-reproducibility-standards/reproducibility-iterative-process.png){fig-alt="Illustration of reproducibility as an iterative process (DALL-E 3)" fig-align="center" width="100%"}
+:::
+::::
+
+## Course Recap: Core Pillars
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Version control (`git` / GitHub):** Track history and collaborate safely.
+- **Environments (`conda`, `uv`, Docker):** Prevent *"it works on my machine"* failures.
+- **Tidy data & visualization:** Keep inputs structured and figures script-generated.
+- **Workflows & packages (`Snakemake`, R/Python packages):** Automate end-to-end execution and reuse tested code.
+- **Documentation & review:** Make work legible to collaborators and your future self.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s25-recap-reproducibility-standards/reproducibility-pillars.png){fig-alt="Illustration of the core pillars of computational reproducibility (DALL-E 3)" fig-align="center" width="100%"}
+:::
+::::
+
+## Reproducibility Tiers: A Sliding Scale
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Bronze:** Data, models, and code are publicly available.
+- **Silver:** Bronze + dependencies pinned, environment & documentation provided, and random seeds fixed.
+- **Gold:** Silver + fully reproducible with a **single command**.
+:::
+
+::: {.column width="50%"}
+![](../assets/lectures/s25-recap-reproducibility-standards/reproducibility-spectrum.png){fig-alt="Sliding scale of computational reproducibility tiers from Bronze to Gold" fig-align="center" width="100%"}
+:::
+::::
+
+## Six Habits for Gold-Tier Reproducibility
+
+:::: {.columns}
+::: {.column width="58%"}
+1. **Start early:** Initialize version control and docs on day one.
+2. **Automate:** Use workflows (`Snakemake`) and containers (`Docker`).
+3. **Improve incrementally:** Refactor, add tests, and update docs continuously.
+4. **Test & share:** Publish on GitHub, PyPI, or CRAN for community feedback.
+5. **Adapt to new tools:** Stay current with packaging and AI-assisted workflows.
+6. **Release cleanly:** Tag releases at submission and peer-review milestones.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s25-recap-reproducibility-standards/reproducibility-future-self.png){fig-alt="Illustration of leaving clear reproducible records for your future self (DALL-E 3)" fig-align="center" width="100%"}
+:::
+::::
+
+## Hands-On: Improve the Course Repository
+
+:::: {.columns}
+::: {.column width="55%"}
+1. **Identify an issue:** Spot a typo, unclear instruction, or structural improvement in the course GitHub repo.
+2. **Sync & branch:** Fetch/merge `upstream/main` and create a focused feature branch (`git checkout -b fix-...`).
+3. **Open a bite-sized PR:** Make one clean, focused change and submit a pull request for review.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s25-recap-reproducibility-standards/reproducibility-improving-course.png){fig-alt="Illustration of collaborative open-source improvement via pull requests" fig-align="center" width="100%"}
+:::
+::::

@@ -1,0 +1,62 @@
+---
+title: "Developing an R or Python Package"
+subtitle: "BIMA7601 | Module 4: Reproducible workflows & deployment"
+author: "Gregory Way, PhD"
+date: "2027-04-13"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- Python packaging ecosystem (`PyPA`, `Poetry`, `pyproject.toml`, `pip` / `PyPI`)
+- R packaging ecosystem (`devtools`, `roxygen2`, `usethis`, `testthat`)
+- Hands-on Assignment: Developing an R or Python package
+
+## Python Packaging Ecosystem
+
+:::: {.columns}
+::: {.column width="58%"}
+- **PyPA (Python Packaging Authority):** Authoritative guide to structuring, building, and distributing Python projects ([packaging.python.org](https://packaging.python.org/)).
+- **`pyproject.toml` & Poetry / UV:** Manage package metadata, dependencies, and reproducible builds (`poetry build`) in one place.
+- **Distribution:** Install locally in editable mode (`pip install -e .`) or publish to GitHub / PyPI.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s20-developing-r-python-package/pypa-logo.png){fig-alt="Python Packaging Authority (PyPA) logo" fig-align="center" width="55%"}
+![](../assets/lectures/s20-developing-r-python-package/poetry-logo.png){fig-alt="Poetry logo" fig-align="center" width="45%"}
+![](../assets/lectures/s20-developing-r-python-package/pip-pypi-logo.png){fig-alt="PyPI logo" fig-align="center" width="45%"}
+:::
+::::
+
+## R Packaging Ecosystem
+
+:::: {.columns}
+::: {.column width="58%"}
+- **`usethis`:** Scaffolds package structure (`usethis::create_package("path/to/package")`).
+- **`roxygen2`:** Generates `man/` documentation and `NAMESPACE` directly from inline function comments.
+- **`devtools` & `testthat`:** Streamline local installation (`devtools::install()`), unit testing, and building (`devtools::build()`).
+- Reference: [R Packages (2e)](https://r-pkgs.org/)
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s20-developing-r-python-package/r-devtools-logo.png){fig-alt="R devtools hex logo" fig-align="center" width="42%"}
+![](../assets/lectures/s20-developing-r-python-package/r-roxygen2-logo.png){fig-alt="R roxygen2 hex logo" fig-align="center" width="42%"}
+![](../assets/lectures/s20-developing-r-python-package/r-usethis-logo.png){fig-alt="R usethis hex logo" fig-align="center" width="42%"}
+:::
+::::
+
+## Assignment: Build an R or Python Package
+
+1. **Select a utility function** you use frequently in your research and initialize a Git repository.
+2. **Scaffold the package:** Use `usethis::create_package()` (R) or `pyproject.toml` / `cookiecutter-pypackage` (Python).
+3. **Implement, document & test:**
+   - Place code in `R/` or `your_package/`.
+   - Add `roxygen2` comments or Python docstrings.
+   - Add unit tests (`testthat` or `pytest`) and complete `DESCRIPTION` or `pyproject.toml` metadata.
+4. **Install & build:** Verify local installation (`devtools::install()` / `pip install .`) and write a brief summary of purpose and limitations.

@@ -1,0 +1,39 @@
+---
+title: "Hands-On: Bad Graph Contest"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way, PhD"
+date: "2027-02-18"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Session Overview
+
+- **Module:** Module 1: Reproducible practice fundamentals
+- **Format:** Flipped classroom / Hands-on
+- **Objective:** Gain fluency with plotting software (`ggplot2`, `plotnine`, or `seaborn`) by intentionally breaking data visualization best practices—and diagnosing why bad graphs mislead.
+
+## What Makes a Graph "Bad"?
+
+- **Misleading encodings:** Truncated y-axes on bar charts, dual y-axes with unrelated scales, 3D perspective distortion.
+- **Overloaded aesthetics:** Encoding >4 variables in a single panel with clashing shapes, sizes, and non-colorblind-safe palettes.
+- **Unreadable layout:** Tiny or overlapping labels, missing units, cluttered or detached legends, zero white space.
+- **Wrong chart type:** Pie charts for high-cardinality counts, connecting unordered categories with lines.
+
+## Contest Rules & Workflow
+
+1. **Dataset:** Everyone starts from the built-in R `diamonds` dataset (`data("diamonds")` in R, or exported/loaded via `seaborn`/`plotnine` in Python).
+2. **Build your worst graph (30 minutes):** Intentionally incorporate multiple visualization mistakes to make your figure misleading or hard to interpret.
+3. **Present & critique (≤ 2 minutes each):** Show your PNG and explain the exact mistakes you introduced and how they distort clarity or accuracy.
+4. **Vote:** Class votes on the worst graph for bragging rights!
+
+## Deliverables & Tools
+
+- **Deliverable:** A PNG image of your intentionally bad graph, plus the reproducible script/notebook that generated it.
+- **Suggested tools:** `ggplot2` (R) or `plotnine` / `seaborn` (Python).
+- **Tip:** Think about everything that makes a publication figure clear—and systematically do the opposite!

@@ -1,0 +1,35 @@
+---
+title: "FAIR, metadata, file formats"
+subtitle: "BIMA7601 | Module 3: Biomedical data standards & regulatory context"
+author: "Gregory Way"
+date: "2027-03-23"
+---
+
+## Session Overview
+
+- **Module:** Module 3: Biomedical data standards & regulatory context
+- **Format:** Lecture/Hands-on
+- **Focus:** What does it mean to have FAIR data? What are metadata standards? Why are file formats important?
+
+::: {.notes}
+Session 15 (2027-03-23) — FAIR, metadata, file formats. Format: Lecture/Hands-on.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

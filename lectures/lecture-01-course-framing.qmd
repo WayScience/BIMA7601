@@ -1,0 +1,230 @@
+---
+title: "Course Framing & Capstone Introduction"
+subtitle: "BIMA7601: Computational Foundations — Algorithms, Systems, & Reproducible Science"
+author: "Gregory Way, PhD & Jim Costello, PhD"
+date: "2027-01-26"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- Introductions & course mission
+- BIMA7601 structure, modules, and assessments
+- Capstone introduction & Core 3 / Core 4 connection
+- What is reproducibility in computational research?
+- Motivating theory, experimental design, and in-class prompt
+
+::: {.notes}
+Welcome students to Session 1 of BIMA7601 (Jan 26, 2027). Set expectations for a 90-minute interactive lecture co-led with Jim Costello, framing how the course prepares first-year PhD students right before they enter dissertation labs.
+:::
+
+## Course Overview: Mission Statements
+
+- **Course mission:** Build the computational infrastructure and reproducible habits that increase the impact of your PhD research—and beyond.
+- **Instructor mission:** Foster a computational mindset grounded in rigor, reproducibility, and sound engineering judgment.
+- **Your mission:** Drive your own learning and turn good intentions into default research practice.
+
+::: {.notes}
+Adapted from CPBS7601's mission framing and BIMA7601's course objectives and expectations. Emphasize that students aren't expected to be professional software engineers coming in, only to have basic coding proficiency and curiosity.
+:::
+
+## Course Overview: By the Numbers
+
+- **Schedule:** Spring 2027 (3 credits), Jan 26 – May 13, 2027 (no class Mar 16 & Mar 18 for Spring Break)
+- **Meets:** Tuesdays & Thursdays, 9:30 – 11:00 AM (1.5 hrs/session; 30 active sessions)
+- **Location:** Research 1 North (P18) – P18-1004
+- **Teaching team:** Gregory Way (Course Director), Jim Costello, guest/module faculty, and EAs/TAs
+
+::: {.notes}
+Update logistics from CPBS7601 (Fall 2025, M-F, RC1 South) to BIMA7601 (Spring 2027, T/Th, Research 1 North P18-1004). Note that sessions blend lectures, hands-on blocks, flipped presentations, and shared capstone work.
+:::
+
+## Six Modules Across Spring 2027
+
+1. **Reproducibility fundamentals** (Weeks 1–4): Framing, git/GitHub, environments, wrangling, visualization
+2. **Algorithms** (Weeks 4–6): Complexity, correctness, tradeoffs, biomedical methods, by-hand builds
+3. **Biomedical data standards & regulatory context** (Weeks 7–8): DUAs, de-identification, access, FAIR/metadata/formats, ethics
+4. **Reproducible workflows & deployment** (Weeks 9–11): Orchestration, packaging/testing, docs, CI/CD
+5. **Computing intuition** (Weeks 12–13): Software gardening, local/HPC/cloud/hybrid, research MLOps, RSE practice
+6. **Summary** (Weeks 14–15): Reproducibility recap, docs & code review, AI pair programming, shared capstone
+
+::: {.notes}
+Walk through the six-module arc so students see how early habits (git, environments, tidy data) support algorithms, data governance, workflows/packages, compute choices, and final capstone auditing.
+:::
+
+## Assignments, Presentations & Capstone
+
+- **Assignment 1 (Module 1):** Set up your capstone project as a reproducible GitHub repository
+- **Assignment 2 (Module 4):** Develop an R or Python package
+- **Three presentations:**
+  - *Module 2:* Student-selected algorithm (by-hand walkthrough, limitations, application)
+  - *Module 3:* Category of biomedical data (generation, formats/metadata, access, FAIR example)
+  - *Module 4:* Unfamiliar open-source package (3 slides, 3 minutes)
+- **Capstone project (Module 6):** Shared with Core 3
+
+::: {.notes}
+Highlight how assignments and presentations build directly toward the capstone rather than feeling like isolated busywork. Mention that assignments are graded on a 1–4 understanding rubric and hands-on/assignments are scoped to stay manageable (~2 hours).
+:::
+
+## Capstone Introduction & Core 3 Connection
+
+- **Shared Core 3 / Core 4 capstone (May 13):**
+  - Here (Core 4), you build a project pipeline meeting our reproducibility standards.
+  - Core 3 students evaluate and audit that same pipeline.
+- **Why this matters:** Reproducibility isn't just for *you*—it makes your work legible, verifiable, and reusable by collaborators and reviewers.
+- Start thinking early about your capstone scope and talk with advisors/instructors.
+
+::: {.notes}
+Have Jim Costello expand on the Core 3 / Core 4 shared capstone model and what Core 3 auditors look for. Emphasize that designing for external auditability changes how you structure code, data, and documentation from day one.
+:::
+
+## Course Norms & AI/ML Principles
+
+- **Open source & community:** Materials use permissive open-source licenses; show up on time, engage, and help your neighbor.
+- **AMC AI/ML principles in action:**
+  - Never enter identifiable patient data into third-party tools.
+  - Verify outputs critically (watch for bias and hallucinations).
+  - Disclose AI/ML tools used (name, version, and how used) transparently.
+- **Why we do things by hand first:** Module 2 builds algorithms by hand so you can compare your reasoning against AI outputs; Module 6 covers paired programming with AI.
+
+::: {.notes}
+Bridge CPBS7601's "guiding philosophy" and housekeeping into BIMA7601's explicit AI/ML policy and expectations. Remind students to check syllabus/prep notes before Thursday's Git/GitHub session (Jan 28).
+:::
+
+## Questions on Course Overview?
+
+- Logistics, schedule, or module flow
+- Presentations, assignments, or capstone expectations
+- AI/ML guidelines or prerequisite questions
+
+::: {.notes}
+Pause for open Q&A before transitioning into the conceptual core: what reproducibility means in computational research.
+:::
+
+## What Is "Reproducibility" in Computational Research?
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Working definition:** The extent to which a scientist obtains a consistent result when repeating an experiment.
+- **The devil is in the details:**
+  - What do you mean by *"extent"*?
+  - What do you mean by *"consistent"*?
+  - How do you define *"repeating"*?
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s01-course-framing-capstone/reproducibility-scale-bananas.png){fig-alt="Balance scale comparing two bunches of bananas, illustrating consistency in repeated measurements (DALL-E 3)" fig-align="center" width="100%"}
+:::
+::::
+
+::: {.notes}
+Ported from CPBS7601 Slide 14. Prompt students to give concrete examples where two runs of the same computational workflow produce slightly different numbers or figures.
+:::
+
+## Factors That Influence Reproducibility
+
+- **Scale / resolution:** An analysis, an experiment, a figure, a publication, or a PhD dissertation?
+- **Stochasticity:** Random seeds, probabilistic models, non-deterministic algorithms.
+- **Compute:** Software/library versions, numerical stability, running today vs. years later.
+- **Data:** Chunking/streaming large datasets, preprocessing updates, missingness.
+- **People:** Reproducing your own work next month vs. reproducing someone else's work.
+
+::: {.notes}
+Ported from CPBS7601 Slide 15. Highlight that "reproducible" is multi-dimensional—an analysis can be bit-for-bit reproducible on one machine and fail completely in a new environment or on new data.
+:::
+
+## Biology Is Messy, Computational Biology Need Not Be
+
+:::: {.columns}
+::: {.column width="58%"}
+- Biological systems have inherent noise, heterogeneity, and edge cases.
+- Our computational workflows don't have to compound that messiness with ad-hoc scripts, undocumented steps, and fragile setups.
+- This course gives you concepts, tools, and habits to keep your computational work clean as your PhD scales.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s01-course-framing-capstone/biology-messy-dna.png){fig-alt="Colorful abstract DNA helix and biological components emerging from a box (DALL-E 3)" fig-align="center" width="100%"}
+:::
+::::
+
+::: {.notes}
+Ported from CPBS7601 Slide 16. Connects directly to BIMA7601 Learning Outcome 1 (reproducible practice as default habit).
+:::
+
+## Why Should We Be Reproducible?
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Trust & scientific integrity:** Credibility in the face of reproducibility concerns.
+- **Speed & leverage:** Saves time across iterations, revisions, and new lab members—*even if it takes slightly more effort upfront*.
+- **Standards & career readiness:** Increasingly expected by journals, funders, collaborators, and your own future self (your computational lab notebook).
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s01-course-framing-capstone/baker-2016-reproducibility-survey.png){fig-alt="Nature survey by Baker (2016) showing scientists' experiences with failing to reproduce experiments and publishing reproduction attempts" fig-align="center" height="520px"}
+:::
+::::
+
+::: {.notes}
+Ported from CPBS7601 Slide 18 (citing Baker 2016). Address the classic tension: cutting corners feels faster in the narrow short term, but creates compounding friction over a multi-year PhD.
+:::
+
+## Designing a Computational Experiment
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Like baking a cake:** Similar core ingredients across many variations; good design + careful execution leads to reliable results.
+- **Core ingredients:**
+  - Hypothesis (even in "discovery" or "objective-driven" work)
+  - Data & positive/negative controls
+  - Method/model, processing pipeline, and statistical test
+  - A plan for when something goes wrong & regular iteration/communication
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s01-course-framing-capstone/experiment-design-cake.png){fig-alt="Frosted layer cake illustrating a well-designed experiment (DALL-E 3)" fig-align="center" height="245px"}
+
+![](../assets/lectures/s01-course-framing-capstone/experiment-ingredients-baking.png){fig-alt="Baking ingredients arranged on a counter representing experimental ingredients (DALL-E 3)" fig-align="center" height="245px"}
+:::
+::::
+
+::: {.notes}
+Synthesizes CPBS7601 Slides 19–22. Emphasize that even exploratory or discovery-driven computational analyses have hypotheses or explicit analytical questions, and data quality/controls constrain what reproducibility can achieve.
+:::
+
+## Comp Bio & Wet-Lab Collaboration
+
+- **Computational-only experiments:** Constrained by available controls, sample size, data quality, and compute limits.
+- **Collaborative data generation:**
+  - *Wet-lab / data generators:* Engage computational biologists early before data collection locks in biases or batch/design flaws.
+  - *Computational biologists:* Advise on randomization, controls, metadata, and analytical limitations upfront.
+
+::: {.notes}
+Ported from CPBS7601 Slide 22. Very relevant to first-year PhD students entering labs across CB, NRSC, HMGG, and related programs.
+:::
+
+## In-Class Design Prompt: A Simple Computational Experiment
+
+:::: {.columns}
+::: {.column width="58%"}
+- Pair up and sketch a **simple computational experiment** relevant to your interests:
+  1. What is your question/hypothesis and expected data/controls?
+  2. What could break reproducibility (stochasticity, environment, data size/format, handoffs)?
+  3. How would you document and verify it?
+- Be ready to share one failure mode or design choice in ~5 minutes.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s01-course-framing-capstone/experiment-execution-messy-chef.png){fig-alt="Cartoon cat chef in a messy kitchen illustrating iterative experimental execution (DALL-E 3)" fig-align="center" width="100%"}
+:::
+::::
+
+::: {.notes}
+Adapts CPBS7601 Slide 24's hands-on activity into a concise 10-minute pair-and-share discussion for BIMA7601's 90-minute lecture format. Wrap up with a quick preview of Thursday's session (Jan 28: Version control with git and GitHub).
+:::

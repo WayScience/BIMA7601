@@ -1,0 +1,48 @@
+---
+title: "Setting Up a Reproducible Project"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way, PhD"
+date: "2027-02-09"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Session Overview
+
+- **Module:** Module 1: Reproducible practice fundamentals
+- **Format:** Lecture/Hands-on
+- **Focus:** Setting up your capstone project as a reproducible GitHub repository structure from scratch by hand
+
+## Anatomy of a Reproducible Repository
+
+- **Essential root files:**
+  - `README.md` — project purpose, setup instructions, and how to run analyses
+  - `LICENSE` — explicit open-source usage terms (e.g., BSD-3-Clause, MIT)
+  - `.gitignore` — exclude temporary files, caches, credentials, and raw large data
+  - Environment spec (`environment.yml`, `pyproject.toml`, or `renv.lock`)
+  - `CITATION.cff` — standardized citation metadata
+
+## Organizing Analysis & Pipeline Code
+
+- **Module-based layout:** Separate raw data download, preprocessing, exploratory analysis, and figure generation into numbered or clearly named directories (e.g., `0.download_data/`, `1.preprocess/`, `2.analysis/`).
+- **Keep raw data immutable:** Never overwrite raw inputs; write derived outputs to separate `results/` or `figures/` folders.
+- **Avoid hardcoded local paths:** Use relative paths from the repository root so collaborators (and Core 3 auditors) can run your code anywhere.
+
+## Writing Effective `README.md` Files with Markdown
+
+- Structure sections clearly with headings (`#`, `##`, `###`), lists, and fenced code blocks for exact commands.
+- Link directly to datasets, environment files, and key scripts.
+- Include expected inputs, outputs, and runtime notes so someone new can reproduce your workflow without guessing.
+- *Optional polish:* Use [Shields.io](https://shields.io/) badges for license, language, or CI status.
+
+## Hands-On Assignment: Capstone Repo Setup
+
+1. **Create a new GitHub repository** for your BIMA7601 capstone project (with an open-source `LICENSE` and `.gitignore`).
+2. **Clone it locally** into your `repos/` directory and design a clean, modular folder structure (`data/`, `scripts/` or numbered analysis modules, `results/`, `figures/`).
+3. **Add an environment specification** (`environment.yml` or `pyproject.toml`) and verify it builds cleanly.
+4. **Write a clear `README.md`** explaining the project goal, directory layout, and reproduction steps, then commit and push via a clean pull request or structured commits.
