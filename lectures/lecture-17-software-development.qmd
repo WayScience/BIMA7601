@@ -1,0 +1,79 @@
+---
+title: "Software Development"
+subtitle: "BIMA7601 | Module 4: Reproducible workflows & deployment"
+author: "Gregory Way, PhD"
+date: "2027-04-01"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- What is a software package and why build one?
+- When to package your research code
+- Paths to packaging & repository design
+- Philosophy of packaging: modularity, testing, and maintenance
+
+## What Is a Software Package?
+
+:::: {.columns}
+::: {.column width="55%"}
+- A collection of reusable code, functions, and/or data structured for reliable installation and sharing.
+- **Purpose:** Turn one-off analysis scripts into organized, tested, and distributable tools for yourself and the broader scientific community.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s17-software-development/package-concept-diagram.png){fig-alt="Diagram illustrating reusable software package components" fig-align="center" width="100%"}
+:::
+::::
+
+## When Should You Package Code?
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Key questions to ask:**
+  - How much time will packaging save you (and others) over the life of the project?
+  - How complex is the task you are abstracting into reusable functions?
+  - Are you copying and pasting the same utility functions across multiple notebooks or repos?
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s17-software-development/packaging-time-tradeoff.png){fig-alt="Illustration of packaging time investment vs long-term payoff (DALL-E 3)" fig-align="center" width="100%"}
+:::
+::::
+
+## Paths to Packaging
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Start with the software in mind:**
+  1. Create a dedicated GitHub repository and choose a clear package name.
+  2. Set up packaging metadata, license, and test scaffolding early.
+  3. Write modular functions alongside unit tests (`pytest` / `testthat`).
+  4. Document usage and release cleanly.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s17-software-development/paths-to-packaging.png){fig-alt="Workflow diagram showing paths to packaging research software" fig-align="center" width="100%"}
+:::
+::::
+
+## Packaging Philosophy: Organization & Design
+
+:::: {.columns}
+::: {.column width="60%"}
+- **Organization matters as much as content:**
+  - **Modularity:** Separate core logic into small, single-purpose functions and modules.
+  - **Consistent naming:** Clear, predictable function and file names reduce cognitive load.
+  - **Testing & maintenance:** Automated tests verify correctness as code evolves and make refactoring safe.
+:::
+
+::: {.column width="40%"}
+![](../assets/lectures/s17-software-development/packaging-philosophy-github.png){fig-alt="GitHub repository icon representing open-source package organization" fig-align="center" width="60%"}
+:::
+::::

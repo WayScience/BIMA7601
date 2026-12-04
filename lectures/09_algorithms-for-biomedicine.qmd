@@ -1,0 +1,35 @@
+---
+title: "Algorithms for biomedicine"
+subtitle: "BIMA7601 | Module 2: Algorithms"
+author: "Fuyong Xing"
+date: "2027-02-23"
+---
+
+## Session Overview
+
+- **Module:** Module 2: Algorithms
+- **Format:** Lecture
+- **Focus:** Named methods (e.g., k-means): data structures and core update rule
+
+::: {.notes}
+Session 09 (2027-02-23) — Algorithms for biomedicine. Format: Lecture.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

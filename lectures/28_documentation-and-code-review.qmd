@@ -1,0 +1,35 @@
+---
+title: "Documentation and Code review"
+subtitle: "BIMA7601 | Module 6: Summary"
+author: "Gregory Way"
+date: "2027-05-06"
+---
+
+## Session Overview
+
+- **Module:** Module 6: Summary
+- **Format:** Lecture/Hands-on
+- **Focus:** On the importance of documentation and code review in the AI era
+
+::: {.notes}
+Session 28 (2027-05-06) — Documentation and Code review. Format: Lecture/Hands-on.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

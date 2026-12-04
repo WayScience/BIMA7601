@@ -1,0 +1,35 @@
+---
+title: "Artificial intelligence and software dev"
+subtitle: "BIMA7601 | Module 6: Summary"
+author: "Gregory Way"
+date: "2027-05-11"
+---
+
+## Session Overview
+
+- **Module:** Module 6: Summary
+- **Format:** Lecture/Hands-on
+- **Focus:** Paired programming with AI under the course's AI/ML use principles
+
+::: {.notes}
+Session 29 (2027-05-11) — Artificial intelligence and software dev. Format: Lecture/Hands-on.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

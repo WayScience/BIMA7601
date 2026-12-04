@@ -1,0 +1,35 @@
+---
+title: "Hands-on: Bad graph contest"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way"
+date: "2027-02-16"
+---
+
+## Session Overview
+
+- **Module:** Module 1: Reproducible practice fundamentals
+- **Format:** Flipped classroom
+- **Focus:** Compete with your peers for bad graph bragging rights!
+
+::: {.notes}
+Session 07 (2027-02-16) — Hands-on: Bad graph contest. Format: Flipped classroom.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

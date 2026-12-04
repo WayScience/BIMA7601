@@ -1,0 +1,35 @@
+---
+title: "Data visualization"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way"
+date: "2027-02-11"
+---
+
+## Session Overview
+
+- **Module:** Module 1: Reproducible practice fundamentals
+- **Format:** Lecture/Hands-on
+- **Focus:** Principles of data visualization, grammar of graphics, mindset and story telling, interactive data visualizations, shiny
+
+::: {.notes}
+Session 06 (2027-02-11) — Data visualization. Format: Lecture/Hands-on.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

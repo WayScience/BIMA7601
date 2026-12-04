@@ -1,0 +1,35 @@
+---
+title: "Algorithm in focus II"
+subtitle: "BIMA7601 | Module 2: Algorithms"
+author: "Guest"
+date: "2027-03-02"
+---
+
+## Session Overview
+
+- **Module:** Module 2: Algorithms
+- **Format:** Lecture
+- **Focus:** Walkthrough of algorithm, including implementation and application
+
+::: {.notes}
+Session 11 (2027-03-02) — Algorithm in focus II. Format: Lecture.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

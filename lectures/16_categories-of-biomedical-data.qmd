@@ -1,0 +1,35 @@
+---
+title: "Presentations: Categories of biomedical data"
+subtitle: "BIMA7601 | Module 3: Biomedical data standards & regulatory context"
+author: "Gregory Way"
+date: "2027-03-25"
+---
+
+## Session Overview
+
+- **Module:** Module 3: Biomedical data standards & regulatory context
+- **Format:** Flipped classroom
+- **Focus:** Omics and molecular data, genetic and genomic data, protected health information: generation, structure, provenance, access
+
+::: {.notes}
+Session 16 (2027-03-25) — Presentations: Categories of biomedical data. Format: Flipped classroom.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

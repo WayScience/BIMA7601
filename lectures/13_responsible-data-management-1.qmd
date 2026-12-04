@@ -1,0 +1,35 @@
+---
+title: "Responsible data management I"
+subtitle: "BIMA7601 | Module 3: Biomedical data standards & regulatory context"
+author: "Charlotte Russel (SOM IT)"
+date: "2027-03-09"
+---
+
+## Session Overview
+
+- **Module:** Module 3: Biomedical data standards & regulatory context
+- **Format:** Lecture
+- **Focus:** Intro lecture: data use agreements, de-identification, access control
+
+::: {.notes}
+Session 13 (2027-03-09) — Responsible data management I. Format: Lecture.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

@@ -1,0 +1,15 @@
+project:
+  type: default
+  render:
+    - "lectures/*.qmd"
+
+format:
+  revealjs:
+    theme: [simple, styles/bima7601.scss]
+    slide-number: true
+    transition: fade
+    chalkboard: false
+    code-fold: false
+    code-overflow: wrap
+    fig-align: center
+    footer: "BIMA7601: Computational Foundations | Spring 2027"

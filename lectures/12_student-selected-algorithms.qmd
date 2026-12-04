@@ -1,0 +1,35 @@
+---
+title: "Presentations: Student-selected algorithms"
+subtitle: "BIMA7601 | Module 2: Algorithms"
+author: "Gregory Way / Fuyong Xing"
+date: "2027-03-04"
+---
+
+## Session Overview
+
+- **Module:** Module 2: Algorithms
+- **Format:** Flipped classroom
+- **Focus:** Full by-hand build of student-selected methods
+
+::: {.notes}
+Session 12 (2027-03-04) — Presentations: Student-selected algorithms. Format: Flipped classroom.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

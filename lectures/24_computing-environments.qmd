@@ -1,0 +1,35 @@
+---
+title: "Computing environments (e.g., cloud, hpc)"
+subtitle: "BIMA7601 | Module 5: Computing intuition"
+author: "Faisal Alquaddoomi"
+date: "2027-04-22"
+---
+
+## Session Overview
+
+- **Module:** Module 5: Computing intuition
+- **Format:** Lecture
+- **Focus:** When each is the right choice, and what changes the answer
+
+::: {.notes}
+Session 24 (2027-04-22) — Computing environments (e.g., cloud, hpc). Format: Lecture.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

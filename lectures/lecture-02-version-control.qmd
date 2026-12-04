@@ -1,0 +1,169 @@
+---
+title: "Version Control"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way, PhD"
+date: "2027-02-02"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- What is version control?
+- Why use version control?
+- Basics of `git` and GitHub
+- Typical GitHub workflows and branching strategies
+- Data limits, repository types, and navigating open source
+- The computational biologist mindset
+- Hands-on: Setting up and using GitHub
+
+## What Is Version Control?
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Definition:** The practice of tracking and managing changes to files (code, data, documentation, etc.).
+- **Distributed version control systems:** Git, Mercurial.
+- **Developer platforms:** GitHub, GitLab, Bitbucket.
+- Tracks commits, branches, merges, and version hashes over time.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s02-version-control/vcs-platforms.png){fig-alt="Developer platforms and distributed version control systems" fig-align="center" width="100%"}
+:::
+::::
+
+## Why Use Version Control? Case Study #1
+
+- A collaborative team (data pipeline expert, statistician, ML specialist) passed code and processed data via email.
+- The statistician found a significant effect; later, the ML specialist spotted and fixed a minor bug in the processing script, producing contradicting results.
+- **Questions:** What went wrong with this handoff? How would version control prevent silent divergence?
+
+## Why Use Version Control? Case Study #2
+
+- A PhD candidate completed a complex 3-month analysis relying on a paper notepad and memory, then moved to a new project.
+- Six months later, a peer reviewer flagged potential errors—and the candidate could no longer reconstruct exact code or parameters.
+- **Questions:** How much time did the candidate actually save? How does version control act as a computational lab notebook?
+
+## Basics of Git
+
+:::: {.columns}
+::: {.column width="65%"}
+- Free, open-source distributed version control system ([git-scm.com](https://git-scm.com/), [docs](https://git-scm.com/docs/)).
+- Manages changing files locally and powers GitHub.
+- **95% of daily usage is five commands:**
+  - `git add` — stage a file state ready to be committed
+  - `git commit` — create a new snapshot in history
+  - `git status` — inspect current repository state
+  - `git push` — upload local commits to a remote
+  - `git pull` — fetch and merge remote changes locally
+- Advanced reference: [ndpsoftware.com/git-cheatsheet.html](https://ndpsoftware.com/git-cheatsheet.html)
+:::
+
+::: {.column width="35%"}
+![](../assets/lectures/s02-version-control/git-icon.png){fig-alt="Git logo" fig-align="center" width="60%"}
+:::
+::::
+
+## Git Vocabulary
+
+- **Remote:** Files hosted on a developer platform (where you clone from and push to).
+- **Branch:** An independent working state for developing new features or fixes.
+- **Fetch / Pull:** Downloading commits from a remote (`fetch`) and merging them (`pull`).
+- **Merge:** Combining changes from one branch or state into another.
+- **Add / Commit:** Staging modified files (`add`) and recording a permanent snapshot (`commit`).
+
+## Basics of GitHub
+
+:::: {.columns}
+::: {.column width="62%"}
+- A developer platform for hosting and collaborating on `git` repositories.
+- **Repository:** The collection of files and history that compose your project.
+- **Fork:** Creating a personal copy of someone else's repository under your account.
+- **Clone:** Downloading a repository copy to your local machine.
+:::
+
+::: {.column width="38%"}
+![](../assets/lectures/s02-version-control/github-logo.png){fig-alt="GitHub logo" fig-align="center" width="80%"}
+:::
+::::
+
+## Typical GitHub Workflow
+
+1. **Fork** the upstream repository (if contributing to someone else's project).
+2. **Clone** the repository to your local `repos/` directory.
+3. Create a feature **branch** (`git checkout -b ...`).
+4. Make edits, then `git add`, `git commit`, and `git push`.
+5. Open a **Pull Request (PR)** and review changes with collaborators.
+
+## Branching Strategies
+
+:::: {.columns}
+::: {.column width="52%"}
+- **GitFlow:** Separate branches for features, releases, and hotfixes; suited for large multi-contributor projects with formal releases.
+- **Trunk-based development:** A single `main` branch with short-lived feature branches merged frequently; favored by agile, smaller research teams.
+- Reference: [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
+:::
+
+::: {.column width="48%"}
+![](../assets/lectures/s02-version-control/gitflow-branching-model.png){fig-alt="GitFlow branching model diagram" fig-align="center" width="100%"}
+:::
+::::
+
+## Data in GitHub & Git LFS
+
+:::: {.columns}
+::: {.column width="55%"}
+- You can (and should) version small, essential data—within limits:
+  - **Single files:** 50 MB warning, 100 MB hard limit.
+  - **Repository size:** Ideally < 1 GB (strongly encouraged < 5 GB).
+  - *Tip:* Removing a mistakenly committed large file also requires clearing Git history/cache.
+- **Git Large File Storage (Git LFS):** Handles files from 100 MB up to ~2–5 GB depending on plan; larger datasets belong on external repositories (e.g., Zenodo, OSF, IDR).
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s02-version-control/git-lfs-file-size-tiers.png){fig-alt="File size tiers for GitHub, Git LFS, and external data storage" fig-align="center" width="100%"}
+:::
+::::
+
+## Repository Types & Expected Content
+
+- **Software repositories:** Installable packages (e.g., `pandas-dev/pandas`).
+- **Analysis repositories:** Module-based workflows starting from data download with numbered analysis folders (e.g., `AlexsLemonade/OpenPBTA-analysis`).
+- **Data repositories:** Processing pipelines and I/O specifications (e.g., `WayScience/nf1_schwann_cell_painting_data`).
+- **Expected files:** `README`, `LICENSE`, environment specification, tutorials/access instructions, and citation info.
+
+## Navigating Open Source
+
+:::: {.columns}
+::: {.column width="45%"}
+- Exploring mature repositories (e.g., [pandas-dev/pandas](https://github.com/pandas-dev/pandas)) shows how issues, pull requests, tests, and documentation work together in practice.
+:::
+
+::: {.column width="55%"}
+![](../assets/lectures/s02-version-control/github-pandas-repo.png){fig-alt="Screenshot of the pandas GitHub repository" fig-align="center" width="100%"}
+:::
+::::
+
+## The Computational Biologist Mindset
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Take the long view:** Investing in version control now pays compounding dividends during revisions, handoffs, and dissertation writing.
+- **Improve your surroundings:** Rather than just critiquing the reproducibility crisis, build reproducible habits into every project from day one.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s02-version-control/version-control-mindset.png){fig-alt="Illustration of building sustainable computational biology habits" fig-align="center" width="100%"}
+:::
+::::
+
+## Hands-On: Setting Up and Using GitHub
+
+1. **Account & Git:** Sign up on GitHub (add profile photo and bio) and install `git` ([git-scm.com](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git); Windows users: [gitforwindows.org](https://gitforwindows.org/)).
+2. **SSH keys & folder setup:** Generate an SSH key pair, add it to GitHub ([docs](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)), and create a dedicated `repos/` folder for clones.
+3. **Sandbox PR:** Follow steps 1–7 in [WayScience/sandbox](https://github.com/WayScience/sandbox) to add your details to `students.md`, open a pull request, and review a classmate's PR.

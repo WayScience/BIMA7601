@@ -1,0 +1,35 @@
+---
+title: "Setting up a reproducible project"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way"
+date: "2027-02-04"
+---
+
+## Session Overview
+
+- **Module:** Module 1: Reproducible practice fundamentals
+- **Format:** Hands-on
+- **Focus:** Assignment: Setting up your capstone project as a reproducible project structure from scratch on GitHub by hand.
+
+::: {.notes}
+Session 04 (2027-02-04) — Setting up a reproducible project. Format: Hands-on.
+:::
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+::: {.notes}
+Add session-specific learning objectives aligned with BIMA7601 course outcomes.
+:::
+
+## Core Concepts
+
+- Key concept 1
+- Key concept 2
+
+::: {.notes}
+Port and adapt content from CPBS7601 materials here.
+:::

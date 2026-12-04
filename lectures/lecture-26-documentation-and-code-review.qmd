@@ -1,0 +1,89 @@
+---
+title: "Documentation and Code Review"
+subtitle: "BIMA7601 | Module 6: Summary"
+author: "Gregory Way, PhD"
+date: "2027-05-04"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- Why documentation and readability matter
+- External documentation & Markdown
+- Code documentation: docstrings, comments, and style guides
+- Auto-documentation, testing, linting & `pre-commit`
+- Effective code review (and why small PRs matter)
+
+## Why Documentation Matters
+
+:::: {.columns}
+::: {.column width="55%"}
+- Have you ever downloaded a codebase with no setup instructions—or opened old code and couldn't tell what it did?
+- **Clear documentation:**
+  - Enables collaborators (and Core 3 auditors) to run and verify your work.
+  - Serves as a contract with your future self.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s26-documentation-and-code-review/documentation-pain-points.png){fig-alt="Illustration of confusion from missing or unclear code documentation" fig-align="center" width="100%"}
+:::
+::::
+
+## External Documentation in GitHub Repositories
+
+:::: {.columns}
+::: {.column width="58%"}
+- **`README.md`:** Setup, dependencies, and exact reproduction steps.
+- **`LICENSE`:** Explicit reuse permissions.
+- **`CONTRIBUTING.md` & `CHANGELOG`:** Guidelines for contributors and version history.
+- **Markdown:** Lightweight plain-text formatting for clean headings, code blocks, links, and tables.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s26-documentation-and-code-review/github-repo-docs.png){fig-alt="GitHub repository icon" fig-align="center" width="45%"}
+![](../assets/lectures/s26-documentation-and-code-review/markdown-logo.png){fig-alt="Markdown logo" fig-align="center" width="55%"}
+:::
+::::
+
+## Code Documentation & Style Guides
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Docstrings:** Document each module, class, and function's purpose, parameters, return values, and usage.
+- **Comments:** Explain *why* a non-obvious decision was made, not *what* obvious syntax does.
+- **Style guides:** Follow established standards (e.g., PEP 8 / NumPy / Google docstrings in Python; tidyverse style in R) so every file looks consistent.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s26-documentation-and-code-review/code-style-guides.png){fig-alt="Example of consistent code style and docstring formatting" fig-align="center" width="100%"}
+:::
+::::
+
+## Auto-Docs, Testing & Linting Automation
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Auto-documentation:** `Sphinx` (Autodoc) + Read the Docs build API docs straight from docstrings.
+- **Testing frameworks:** `pytest` (Python) and `testthat` (R) catch regressions automatically.
+- **Linting & `pre-commit`:** Automated formatting (`black`/`ruff`, `styler`) lets code reviewers focus on **architecture and logic** instead of style nitpicks.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s26-documentation-and-code-review/sphinx-autodoc-logo.png){fig-alt="Sphinx documentation logo" fig-align="center" width="45%"}
+![](../assets/lectures/s26-documentation-and-code-review/pytest-logo.png){fig-alt="pytest logo" fig-align="center" width="40%"}
+![](../assets/lectures/s26-documentation-and-code-review/pre-commit-logo.png){fig-alt="pre-commit logo" fig-align="center" width="40%"}
+![](../assets/lectures/s26-documentation-and-code-review/linting-automation-workflow.png){fig-alt="Automated linting and CI workflow diagram" fig-align="center" width="90%"}
+:::
+::::
+
+## Hands-On: Markdown, `pre-commit` & Code Review
+
+1. **Markdown practice:** Build or polish a structured `README.md` (or personal GitHub profile README using headers, links, badges, and code blocks).
+2. **`pre-commit` walkthrough:** Inspect a `.pre-commit-config.yaml` and run automated checks locally before committing.
+3. **Code review mindset:** Keep pull requests small, focused on one logical change, and well-described so reviewers can leave actionable feedback.

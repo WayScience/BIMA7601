@@ -1,0 +1,137 @@
+---
+title: "Data Visualization"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way, PhD"
+date: "2027-02-16"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- Introduction & purpose of data visualization
+- Principles: variables, visual encoding, color palettes, chart types, layouts
+- Grammar of Graphics (`ggplot2`, `patchwork`, `seaborn`, `matplotlib`)
+- Interactive data visualization & Shiny
+- Hands-on / Assignment: Building a Shiny app
+
+## Why Data Visualization Matters
+
+:::: {.columns}
+::: {.column width="55%"}
+- Transforms complex data into visual formats that reveal patterns, trends, and outliers.
+- **Four core roles:**
+  - Exploratory data analysis (EDA)
+  - Data cleaning and QC
+  - Model & pipeline evaluation
+  - Publication storytelling
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s06-data-visualization/dataviz-eda-plot.png){fig-alt="Exploratory data analysis visualization example" fig-align="center" width="80%"}
+![](../assets/lectures/s06-data-visualization/dataviz-publishing-figure.png){fig-alt="Publication-quality multi-panel figure example" fig-align="center" width="80%"}
+:::
+::::
+
+## Variables & Visual Encoding
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Variable types:** Categorical (nominal, ordinal) vs. Numerical (discrete, continuous).
+- **Visual properties:** Position (x/y axes), size, color, shape, and orientation.
+- **Best practice:** Position is the most accurate encoding for numerical values; reserve size and color for secondary variables and avoid overloading >4 variables in one plot.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s06-data-visualization/dataviz-variable-types.png){fig-alt="Diagram of categorical and numerical variable types" fig-align="center" width="100%"}
+![](../assets/lectures/s06-data-visualization/dataviz-visual-encoding-1.png){fig-alt="Visual encoding example mapping variables to axes and color" fig-align="center" width="100%"}
+:::
+::::
+
+## Choosing the Right Color Palette
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Categorical:** Discrete colors for distinct groups.
+- **Sequential:** Ordered gradient from low to high.
+- **Diverging:** Two contrasting colors meeting at a meaningful midpoint.
+- **Tips:** Use color-blind-friendly palettes, ensure high contrast, and specify exact hex codes (`colorbrewer2.org`).
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s06-data-visualization/dataviz-color-palettes.png){fig-alt="Categorical, sequential, and diverging color palette examples" fig-align="center" width="100%"}
+![](../assets/lectures/s06-data-visualization/dataviz-colorbrewer-cu.png){fig-alt="ColorBrewer and CU Anschutz palette reference" fig-align="center" width="90%"}
+:::
+::::
+
+## Choosing the Right Graph & Advanced Plots
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Common charts:** Bar charts (start at zero!), scatter plots, line charts (for ordered/time relationships), and avoid pie charts for count data.
+- **Advanced graphs:** Heatmaps (matrix intensity + clustering), box plots (distributions + outliers), violin plots (full density).
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s06-data-visualization/dataviz-chart-types.png){fig-alt="Comparison of common chart types" fig-align="center" width="90%"}
+![](../assets/lectures/s06-data-visualization/dataviz-complexheatmap.png){fig-alt="ComplexHeatmap multi-panel visualization example" fig-align="center" width="95%"}
+:::
+::::
+
+## Layouts, Hierarchy & Legends
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Visual hierarchy:** Guide the viewer's eye with size, color, alignment, and generous white space.
+- **Annotations & labels:** Use readable font sizes and highlight key trends directly.
+- **Legends:** Keep them simple, clearly placed, and consistent across panels.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s06-data-visualization/dataviz-layout-hierarchy.png){fig-alt="Visual hierarchy and layout example" fig-align="center" width="100%"}
+![](../assets/lectures/s06-data-visualization/dataviz-figure-legends.png){fig-alt="Figure legend clarity and placement example" fig-align="center" width="85%"}
+:::
+::::
+
+## Grammar of Graphics & Visualization Tools
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Layered components:** Data → Aesthetic mappings (`aes`) → Geometric objects (`geom`) → Facets → Statistical transforms → Coordinates → Theme.
+- **Foundation:** All effective plots start with clean, tidy data.
+- **Ecosystem:** `ggplot2` + `patchwork` (R); `matplotlib`, `seaborn`, and `plotnine` (Python).
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s06-data-visualization/grammar-of-graphics-components.png){fig-alt="Grammar of Graphics layered components diagram" fig-align="center" width="100%"}
+![](../assets/lectures/s06-data-visualization/dataviz-ggplot2-logo.png){fig-alt="ggplot2 logo" fig-align="center" width="32%"}
+![](../assets/lectures/s06-data-visualization/dataviz-seaborn-logo.png){fig-alt="seaborn logo" fig-align="center" width="38%"}
+:::
+::::
+
+## Interactive Data Visualization & Shiny
+
+:::: {.columns}
+::: {.column width="58%"}
+- Interactive apps help researchers build intuition on complex datasets and share exploration tools with non-coding collaborators.
+- **Shiny (R):** Build web apps without full-stack web dev using two core pieces:
+  - **UI (`fluidPage`, `shinydashboard`):** Layout, sliders, dropdowns, checkboxes, and output containers.
+  - **Server:** Reactive logic that updates plots and tables dynamically when inputs change.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s06-data-visualization/interactive-shiny-logo.png){fig-alt="Shiny logo" fig-align="center" width="45%"}
+![](../assets/lectures/s06-data-visualization/shiny-reactivity-diagram.gif){fig-alt="Animated diagram of Shiny reactive programming" fig-align="center" width="100%"}
+:::
+::::
+
+## Hands-On: Build a Simple Shiny App
+
+1. **Choose a dataset:** Use a public dataset (or lab data with PI permission—never publish private data).
+2. **Design & build (`app.R`):** Create a `ggplot2` visualization paired with at least **three dynamic user controls** (sliders, dropdowns, checkboxes) using `shiny` / `shinydashboard` / `shinythemes`.
+3. **Reflect:** Document what story the app tells, why interactivity adds value, and any data or software limitations.

@@ -1,0 +1,100 @@
+---
+title: "Data Wrangling"
+subtitle: "BIMA7601 | Module 1: Reproducible practice fundamentals"
+author: "Gregory Way, PhD"
+date: "2027-02-11"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- The mindset of a data scientist
+- Tidy data principles and reshaping
+- Common data wrangling tasks
+- Tutorials: `tidyverse` (R) and `pandas` (Python)
+- Data wrangling for machine learning
+- Hands-on: Comparing t-test results from Python and R
+
+## The Data Scientist Mindset
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Careful and meticulous:** Maintain data integrity and verify assumptions at every step.
+- **Clear and concise communication:** Present complex data and transformations transparently.
+- **Broad focus & specialized tools:** Work across structured, unstructured, and time-series data using domain-appropriate methods.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s05-data-wrangling/data-wrangling-mindset.png){fig-alt="Illustration of data wrangling and structured data transformation (DALL-E 3)" fig-align="center" width="100%"}
+:::
+::::
+
+## What Is Tidy Data?
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Three core rules:**
+  1. Each variable forms a column (with a clear name).
+  2. Each observation forms a row.
+  3. Each type of observational unit forms a table.
+- **Purpose:** Simplifies data manipulation, statistical modeling, and visualization.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s05-data-wrangling/tidy-data-structure.png){fig-alt="Diagram showing variables as columns, observations as rows, and values as cells" fig-align="center" width="100%"}
+:::
+::::
+
+## Tidy Data Quiz: Wide vs. Long
+
+- **Tidy wide:** Columns are `Feature A`, `Feature B`, `Feature C`; rows are `Sample 1`, `Sample 2`.
+- **Tidy long:** Columns are `Sample ID`, `Feature ID`, `Value`—each row is one measurement.
+- **Not tidy:** A single column header or cell encoding multiple variables (e.g., `20_M_2023` combining weight, ID, and year) → split into separate `ID`, `Age`, `Weight`, `Year` columns!
+
+## Common Data Wrangling Operations
+
+- **Reshaping:** Pivoting (long → wide) and unpivoting/melting (wide → long).
+- **Filtering & selecting:** Subsetting rows by conditions and choosing relevant columns.
+- **Joining & merging:** Combining tables by shared keys while checking for duplicates or dropped rows.
+- **Benefits:** Readable operations, easier validation, reduced errors, and stronger reproducibility.
+
+## `tidyverse` (R) & `pandas` (Python)
+
+:::: {.columns}
+::: {.column width="55%"}
+- **R (`tidyverse`):** `dplyr`, `tidyr`, `readr`, and `ggplot2` share a consistent grammar and pipe (`|>`) workflow for tidy tables.
+- **Python (`pandas`):** DataFrames provide vectorized filtering, grouping, reshaping (`melt`/`pivot`), and merging.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s05-data-wrangling/tidyverse-hex-stickers.png){fig-alt="Tidyverse package hex stickers" fig-align="center" width="85%"}
+![](../assets/lectures/s05-data-wrangling/pandas-logo.png){fig-alt="pandas logo" fig-align="center" width="55%"}
+:::
+::::
+
+## Data Wrangling for Machine Learning
+
+:::: {.columns}
+::: {.column width="58%"}
+- Every stage of a stats/ML pipeline expects clean, well-structured, properly aligned inputs.
+- Always ask: *What are your columns? What are your rows?*
+- Prevent data leakage by keeping train/test splits strictly separated before normalization or feature selection.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s05-data-wrangling/tidy-data-ml-pipeline.png){fig-alt="Illustration of tidy data flowing into a machine learning pipeline (DALL-E 3)" fig-align="center" width="100%"}
+:::
+::::
+
+## Hands-On: Comparing T-Test Results from Python and R
+
+1. **Activate environment:** Launch Jupyter using your course Conda environment.
+2. **Load & align:** Read `ttest_results_tidyverse.csv` and `ttest_results_pandas.csv` (from `WayScience/CPBS7601` lecture 4 results) and align rows/columns.
+3. **Quantify differences:** Compute differences in t-statistics and p-values between `t.test()` and `scipy.stats.ttest_ind()`.
+4. **Visualize & diagnose:** Plot the distribution of differences and investigate why discrepancies occur (e.g., Welch vs. Student default, variance assumptions, numerical precision).

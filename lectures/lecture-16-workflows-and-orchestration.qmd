@@ -1,0 +1,105 @@
+---
+title: "Workflows and Orchestration"
+subtitle: "BIMA7601 | Module 4: Reproducible workflows & deployment"
+author: "Gregory Way, PhD"
+date: "2027-03-30"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    code-fold: false
+    toc: false
+---
+
+## Outline
+
+- What is a workflow? What is orchestration?
+- Tasks, dependencies, and Directed Acyclic Graphs (DAGs)
+- Bash scripting & parameterized notebooks (`papermill`, `argparse`)
+- Workflow management systems: Snakemake & Nextflow
+- Hands-on / Assignment: Converting a data wrangling task into a Snakemake workflow
+
+## What Is a Workflow?
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Definition:** A defined sequence of processes or tasks (`Input → Operation 1 → Operation 2 → Output`).
+- Focuses on explicit **inputs and outputs (I/O)** passed as files, in-memory objects, or database records.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s16-workflows-and-orchestration/workflow-pipeline-diagram.png){fig-alt="Workflow pipeline input-to-output diagram" fig-align="center" width="100%"}
+:::
+::::
+
+## What Is Orchestration?
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Definition:** The execution engine that schedules and runs your workflow.
+- Gives the researcher control over:
+  - When tasks run or stop
+  - How many compute resources (CPUs, memory, GPUs) each step uses
+  - Where and in which environment each step executes
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s16-workflows-and-orchestration/orchestration-execution-engine.png){fig-alt="Workflow orchestration execution engine diagram" fig-align="center" width="100%"}
+:::
+::::
+
+## Tasks, Dependencies & DAGs
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Task:** A single unit of work.
+- **Dependency:** The execution order connecting tasks.
+- **Directed Acyclic Graph (DAG):**
+  - **Directed:** Edges flow one way from inputs to outputs.
+  - **Acyclic:** No circular loops.
+  - **Graph:** Nodes (tasks) connected by edges (dependencies).
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s16-workflows-and-orchestration/dag-chaining-example.png){fig-alt="Chained operations in a directed acyclic graph" fig-align="center" width="100%"}
+![](../assets/lectures/s16-workflows-and-orchestration/dag-betschart-2022.png){fig-alt="Example bioinformatics pipeline DAG from Betschart et al. 2022" fig-align="center" width="100%"}
+:::
+::::
+
+## Bash Scripting & Parameterized Execution
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Bash:** Command-line interpreter for automating file management and chaining scripts.
+- **Parameterizing code:**
+  - `papermill`: Parameterize and execute Jupyter notebooks from the CLI or Python API.
+  - `argparse` (Python/R) & Google `fire`: Turn scripts into clean, reusable CLI tools.
+:::
+
+::: {.column width="45%"}
+![](../assets/lectures/s16-workflows-and-orchestration/bash-shell-logo.png){fig-alt="Bash shell logo" fig-align="center" width="55%"}
+![](../assets/lectures/s16-workflows-and-orchestration/cli-argparse-diagram.png){fig-alt="CLI argument parsing diagram" fig-align="center" width="90%"}
+:::
+::::
+
+## Snakemake & Nextflow
+
+:::: {.columns}
+::: {.column width="58%"}
+- **Snakemake:** Python-based, rule-driven workflow manager; automatically resolves dependencies, supports wildcards, and parallelizes independent branches ([docs](https://snakemake.readthedocs.io/)).
+- **Nextflow:** Process- and channel-based workflow system built for scalable, portable pipelines across local, HPC, and cloud environments.
+:::
+
+::: {.column width="42%"}
+![](../assets/lectures/s16-workflows-and-orchestration/orchestration-snakemake-logo.png){fig-alt="Snakemake logo" fig-align="center" width="60%"}
+![](../assets/lectures/s16-workflows-and-orchestration/orchestration-nextflow-logo.png){fig-alt="Nextflow logo" fig-align="center" width="60%"}
+:::
+::::
+
+## Hands-On: Converting a Task into Snakemake
+
+1. **Select a task:** Pick a data-wrangling notebook or script (version `0.0.1`).
+2. **Design the DAG:** Identify explicit inputs, processing rules, and expected outputs (sketch on paper or [dagitty.net](https://www.dagitty.net/dags.html)).
+3. **Write a `Snakefile`:** Define modular rules with `input:`, `output:`, optional wildcards, and resource specs (`threads`, `mem`).
+4. **Execute & document:** Run Snakemake locally end-to-end and write a brief summary of inputs/outputs, pipeline purpose, and dependencies.
